@@ -3,7 +3,7 @@
  "package": "prettyprinter",
  "version": "1.0.0",
  "title": "مكتبة prettyprinter للغة APL",
- "description": "مكتبة prettyprinter للغة APL. كلمات عربية للغة APL تلف حزمة prettyprinter.",
+ "description": "طبع الكائنات بشكل منسّق بأسماء عربية: المستندات والتلوين والأنواع.",
  "entry": "prettyprinter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
